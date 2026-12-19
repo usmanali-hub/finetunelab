@@ -1,0 +1,641 @@
+{
+  "seed": 42,
+  "dataset": {
+    "n_total": 1500,
+    "n_train": 1066,
+    "n_val": 245,
+    "n_test": 189,
+    "classes": [
+      "billing",
+      "delivery",
+      "bug_report",
+      "account_access",
+      "returns",
+      "feature_request"
+    ],
+    "kind_counts": {
+      "noisy": 210,
+      "ambiguous": 298,
+      "clean": 837,
+      "short": 155
+    },
+    "test_kind_counts": {
+      "clean": 116,
+      "ambiguous": 40,
+      "noisy": 27,
+      "short": 6
+    }
+  },
+  "features": {
+    "type": "tfidf (1-2 grams, sublinear)",
+    "dim": 3347
+  },
+  "models": {
+    "majority": {
+      "accuracy": 0.15873015873015872,
+      "macro_f1": 0.04566210045662101,
+      "trainable_params": 0,
+      "confusion_matrix": [
+        [
+          0,
+          0,
+          30,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          35,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          30,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          30,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          35,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          29,
+          0,
+          0,
+          0
+        ]
+      ],
+      "per_class": {
+        "billing": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 30
+        },
+        "delivery": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 35
+        },
+        "bug_report": {
+          "precision": 0.15873015873015872,
+          "recall": 1.0,
+          "f1": 0.27397260273972607,
+          "support": 30
+        },
+        "account_access": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 30
+        },
+        "returns": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 35
+        },
+        "feature_request": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 29
+        }
+      }
+    },
+    "sklearn_logreg": {
+      "accuracy": 0.9629629629629629,
+      "macro_f1": 0.9635514500943354,
+      "trainable_params": 20088,
+      "confusion_matrix": [
+        [
+          29,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          33,
+          0,
+          0,
+          2,
+          0
+        ],
+        [
+          0,
+          0,
+          28,
+          2,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          30,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          34,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          0,
+          28
+        ]
+      ],
+      "per_class": {
+        "billing": {
+          "precision": 1.0,
+          "recall": 0.9666666666666667,
+          "f1": 0.983050847457627,
+          "support": 30
+        },
+        "delivery": {
+          "precision": 0.9705882352941176,
+          "recall": 0.9428571428571428,
+          "f1": 0.9565217391304348,
+          "support": 35
+        },
+        "bug_report": {
+          "precision": 0.9655172413793104,
+          "recall": 0.9333333333333333,
+          "f1": 0.9491525423728815,
+          "support": 30
+        },
+        "account_access": {
+          "precision": 0.9090909090909091,
+          "recall": 1.0,
+          "f1": 0.9523809523809523,
+          "support": 30
+        },
+        "returns": {
+          "precision": 0.9444444444444444,
+          "recall": 0.9714285714285714,
+          "f1": 0.9577464788732395,
+          "support": 35
+        },
+        "feature_request": {
+          "precision": 1.0,
+          "recall": 0.9655172413793104,
+          "f1": 0.9824561403508771,
+          "support": 29
+        }
+      }
+    },
+    "numpy_full": {
+      "accuracy": 0.9523809523809523,
+      "macro_f1": 0.9527788750785025,
+      "trainable_params": 20088,
+      "confusion_matrix": [
+        [
+          29,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          32,
+          1,
+          0,
+          2,
+          0
+        ],
+        [
+          0,
+          0,
+          28,
+          2,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          30,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          34,
+          0
+        ],
+        [
+          0,
+          0,
+          2,
+          0,
+          0,
+          27
+        ]
+      ],
+      "per_class": {
+        "billing": {
+          "precision": 1.0,
+          "recall": 0.9666666666666667,
+          "f1": 0.983050847457627,
+          "support": 30
+        },
+        "delivery": {
+          "precision": 0.9696969696969697,
+          "recall": 0.9142857142857143,
+          "f1": 0.9411764705882354,
+          "support": 35
+        },
+        "bug_report": {
+          "precision": 0.9032258064516129,
+          "recall": 0.9333333333333333,
+          "f1": 0.9180327868852459,
+          "support": 30
+        },
+        "account_access": {
+          "precision": 0.9090909090909091,
+          "recall": 1.0,
+          "f1": 0.9523809523809523,
+          "support": 30
+        },
+        "returns": {
+          "precision": 0.9444444444444444,
+          "recall": 0.9714285714285714,
+          "f1": 0.9577464788732395,
+          "support": 35
+        },
+        "feature_request": {
+          "precision": 1.0,
+          "recall": 0.9310344827586207,
+          "f1": 0.9642857142857143,
+          "support": 29
+        }
+      }
+    },
+    "numpy_lora": {
+      "accuracy": 0.9470899470899471,
+      "macro_f1": 0.9475236725319257,
+      "trainable_params": 10065,
+      "confusion_matrix": [
+        [
+          28,
+          0,
+          1,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          31,
+          1,
+          0,
+          2,
+          0
+        ],
+        [
+          0,
+          0,
+          28,
+          2,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          30,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          34,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          0,
+          28
+        ]
+      ],
+      "per_class": {
+        "billing": {
+          "precision": 0.9655172413793104,
+          "recall": 0.9333333333333333,
+          "f1": 0.9491525423728815,
+          "support": 30
+        },
+        "delivery": {
+          "precision": 0.96875,
+          "recall": 0.8857142857142857,
+          "f1": 0.9253731343283582,
+          "support": 35
+        },
+        "bug_report": {
+          "precision": 0.9032258064516129,
+          "recall": 0.9333333333333333,
+          "f1": 0.9180327868852459,
+          "support": 30
+        },
+        "account_access": {
+          "precision": 0.9090909090909091,
+          "recall": 1.0,
+          "f1": 0.9523809523809523,
+          "support": 30
+        },
+        "returns": {
+          "precision": 0.9444444444444444,
+          "recall": 0.9714285714285714,
+          "f1": 0.9577464788732395,
+          "support": 35
+        },
+        "feature_request": {
+          "precision": 1.0,
+          "recall": 0.9655172413793104,
+          "f1": 0.9824561403508771,
+          "support": 29
+        }
+      }
+    }
+  },
+  "training": {
+    "numpy_full": {
+      "best_epoch": 9,
+      "epochs_run": 15
+    },
+    "numpy_lora": {
+      "best_epoch": 7,
+      "epochs_run": 13,
+      "rank": 3,
+      "base_epochs": 1,
+      "base_test_accuracy": 0.9365079365079365
+    }
+  },
+  "model_error_counts": {
+    "majority": 159,
+    "sklearn_logreg": 7,
+    "numpy_full": 9,
+    "numpy_lora": 10
+  },
+  "pairwise_disagreement": {
+    "majority vs sklearn_logreg": 160,
+    "majority vs numpy_full": 158,
+    "majority vs numpy_lora": 158,
+    "sklearn_logreg vs numpy_full": 2,
+    "sklearn_logreg vs numpy_lora": 3,
+    "numpy_full vs numpy_lora": 3
+  },
+  "error_analysis": {
+    "model": "numpy_full",
+    "n_errors": 9,
+    "n_unique_error_texts": 8,
+    "unique_errors": [
+      {
+        "text": "where is my parcel",
+        "true": "delivery",
+        "predicted": "returns",
+        "kind": "short",
+        "words": 4,
+        "template_id": "delivery:short0",
+        "count": 2
+      },
+      {
+        "text": "Can you add a button to download invoices from the music player billing page. Uploading photos to the music player fails at 90 percent every time",
+        "true": "feature_request",
+        "predicted": "bug_report",
+        "kind": "ambiguous",
+        "words": 26,
+        "template_id": "feature_request:t14+conflict:bug_report",
+        "count": 1
+      },
+      {
+        "text": "I want to dispute a charge of 99 dollars for smart speaker. The password reset link opens the note taking app but shows an error page",
+        "true": "billing",
+        "predicted": "account_access",
+        "kind": "ambiguous",
+        "words": 26,
+        "template_id": "billing:t11+conflict:account_access",
+        "count": 1
+      },
+      {
+        "text": "Tracking says my weather app was delivered but the app shows it in transit. I keep getting error E104 when exporting files from the cloud drive. Thank you for your time",
+        "true": "delivery",
+        "predicted": "bug_report",
+        "kind": "ambiguous",
+        "words": 31,
+        "template_id": "delivery:t14+conflict:bug_report",
+        "count": 1
+      },
+      {
+        "text": "The cloud drive drains my battery completely within two hours of use. Someone else may have accessed my smart speaker account, how do I secure it",
+        "true": "bug_report",
+        "predicted": "account_access",
+        "kind": "ambiguous",
+        "words": 26,
+        "template_id": "bug_report:t8+conflict:account_access",
+        "count": 1
+      },
+      {
+        "text": "Text overlaps the buttons on the weather app home screen on small displays. The password reset link opens the cloud drive but shows an error page. Thank you for your time",
+        "true": "bug_report",
+        "predicted": "account_access",
+        "kind": "ambiguous",
+        "words": 31,
+        "template_id": "bug_report:t9+conflict:account_access",
+        "count": 1
+      },
+      {
+        "text": "I wish the weather app had offline mode for travel. The weather app charged me after crashing during checkout, error E402",
+        "true": "feature_request",
+        "predicted": "bug_report",
+        "kind": "ambiguous",
+        "words": 21,
+        "template_id": "feature_request:t3+conflict:bug_report",
+        "count": 1
+      },
+      {
+        "text": "Please refund my card for the music player I returned, the money has not arrived. I paid for express shipping on order 2054 but the weather app is still not here. This is urgent, please help",
+        "true": "returns",
+        "predicted": "delivery",
+        "kind": "ambiguous",
+        "words": 36,
+        "template_id": "returns:t15+conflict:delivery",
+        "count": 1
+      }
+    ],
+    "by_kind": {
+      "ambiguous": {
+        "errors": 7,
+        "total": 40,
+        "error_rate": 0.175
+      },
+      "clean": {
+        "errors": 0,
+        "total": 116,
+        "error_rate": 0.0
+      },
+      "noisy": {
+        "errors": 0,
+        "total": 27,
+        "error_rate": 0.0
+      },
+      "short": {
+        "errors": 2,
+        "total": 6,
+        "error_rate": 0.3333333333333333
+      }
+    },
+    "top_confusion_pairs": [
+      {
+        "true": "delivery",
+        "predicted": "returns",
+        "count": 2
+      },
+      {
+        "true": "feature_request",
+        "predicted": "bug_report",
+        "count": 2
+      },
+      {
+        "true": "bug_report",
+        "predicted": "account_access",
+        "count": 2
+      },
+      {
+        "true": "billing",
+        "predicted": "account_access",
+        "count": 1
+      },
+      {
+        "true": "delivery",
+        "predicted": "bug_report",
+        "count": 1
+      },
+      {
+        "true": "returns",
+        "predicted": "delivery",
+        "count": 1
+      }
+    ],
+    "errors": [
+      {
+        "text": "where is my parcel",
+        "true": "delivery",
+        "predicted": "returns",
+        "kind": "short",
+        "words": 4,
+        "template_id": "delivery:short0"
+      },
+      {
+        "text": "Can you add a button to download invoices from the music player billing page. Uploading photos to the music player fails at 90 percent every time",
+        "true": "feature_request",
+        "predicted": "bug_report",
+        "kind": "ambiguous",
+        "words": 26,
+        "template_id": "feature_request:t14+conflict:bug_report"
+      },
+      {
+        "text": "I want to dispute a charge of 99 dollars for smart speaker. The password reset link opens the note taking app but shows an error page",
+        "true": "billing",
+        "predicted": "account_access",
+        "kind": "ambiguous",
+        "words": 26,
+        "template_id": "billing:t11+conflict:account_access"
+      },
+      {
+        "text": "Tracking says my weather app was delivered but the app shows it in transit. I keep getting error E104 when exporting files from the cloud drive. Thank you for your time",
+        "true": "delivery",
+        "predicted": "bug_report",
+        "kind": "ambiguous",
+        "words": 31,
+        "template_id": "delivery:t14+conflict:bug_report"
+      },
+      {
+        "text": "The cloud drive drains my battery completely within two hours of use. Someone else may have accessed my smart speaker account, how do I secure it",
+        "true": "bug_report",
+        "predicted": "account_access",
+        "kind": "ambiguous",
+        "words": 26,
+        "template_id": "bug_report:t8+conflict:account_access"
+      },
+      {
+        "text": "Text overlaps the buttons on the weather app home screen on small displays. The password reset link opens the cloud drive but shows an error page. Thank you for your time",
+        "true": "bug_report",
+        "predicted": "account_access",
+        "kind": "ambiguous",
+        "words": 31,
+        "template_id": "bug_report:t9+conflict:account_access"
+      },
+      {
+        "text": "where is my parcel",
+        "true": "delivery",
+        "predicted": "returns",
+        "kind": "short",
+        "words": 4,
+        "template_id": "delivery:short0"
+      },
+      {
+        "text": "I wish the weather app had offline mode for travel. The weather app charged me after crashing during checkout, error E402",
+        "true": "feature_request",
+        "predicted": "bug_report",
+        "kind": "ambiguous",
+        "words": 21,
+        "template_id": "feature_request:t3+conflict:bug_report"
+      },
+      {
+        "text": "Please refund my card for the music player I returned, the money has not arrived. I paid for express shipping on order 2054 but the weather app is still not here. This is urgent, please help",
+        "true": "returns",
+        "predicted": "delivery",
+        "kind": "ambiguous",
+        "words": 36,
+        "template_id": "returns:t15+conflict:delivery"
+      }
+    ]
+  }
+}
